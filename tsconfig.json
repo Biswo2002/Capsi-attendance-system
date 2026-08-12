@@ -1,0 +1,28 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "jsx": "react",
+    "baseUrl": "./src",
+    "paths": {
+      "$/*": ["*"],
+      "$/Routes": ["Routes"],
+      "$/components": ["components/index"],
+      "$/components/*": ["components/*"],
+      "$/private": ["screens/private/index"],
+      "$/private/*": ["screens/private/*"],
+      "$/public": ["screens/public/index"],
+      "$/public/*": ["screens/public/*"],
+      "$/private-attendance": ["screens/private/attendance/index"],
+      "$/private-attendance/*": ["screens/private/attendance/*"],
+      "$/private-history": ["screens/private/history/index"],
+      "$/private-history/*": ["screens/private/history/*"]
+    },
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "ignoreDeprecations": "6.0",
+    "types": ["jest"]
+  },
+  "include": ["src", "App.tsx", "index.js"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
